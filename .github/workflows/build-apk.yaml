@@ -94,10 +94,8 @@ jobs:
           EOF
 
           npx cap add android
-        if [ -f "google-services.json" ]; then
-          cp google-services.json android/app/google-services.json
-        fi
-        npx capacitor-assets generate --android --iconBackgroundColor '#E11D48' --splashBackgroundColor '#FFF7ED'
+          [ -f "google-services.json" ] && cp google-services.json android/app/google-services.json || true
+          npx capacitor-assets generate --android --iconBackgroundColor '#E11D48' --splashBackgroundColor '#FFF7ED'
 
           cat << 'EOF' > patch-android.js
           const fs = require("fs");
