@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "67914895295",
+    "project_id": "spicy-kingdom-pos",
+    "storage_bucket": "spicy-kingdom-pos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:67914895295:android:b95b9d36ac97bd34b79b0a",
+        "android_client_info": {
+          "package_name": "store.spicykingdom.pos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKhiPsGJ-8JlUdoU4EeTOpMarxE3g0QIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
